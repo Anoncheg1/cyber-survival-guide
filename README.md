@@ -63,6 +63,12 @@ Balanced threats:
 - Ring 7: Remote personal machines.
 - Ring 8: Remote random machines.
 
+# Git risks reducing
+- before making change, ensure that you have synced.
+- Pull before pushing
+- Review Changes Before Committing (git diff, git status)
+- Rebase only private branches, dont merge commits, never force-push. ⁠
+
 # Others:
 1. Hide DNS requests with proxy.
 2. Never share personal or sensitive information with centralized LLMs like ChatGPT, don't ask it to fix errors in letters.
